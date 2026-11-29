@@ -1,0 +1,4 @@
+out/
+wallet.json
+secrets/
+node_modules/
